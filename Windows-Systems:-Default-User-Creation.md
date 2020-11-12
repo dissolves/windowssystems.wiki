@@ -17,6 +17,14 @@ Procedure: Group Policy for the Desktop background, Utilizing default and Public
 
 Sources: Places of interest to explore more and get a better understanding
 
+Prelim:
+
+    # ### ## ### 1. Show Hidden File Setting
+	2. Make sure your profile is in the Administrators Group
+	3. Delete All Profiles except Your Admin User ( NOTE: KEEP THE Administrator, Guest, DefaultAccount and WDAGUtilityAccount)
+	4. Create TestUser1 (Will be used as default user to test) and TestAdmin1 (Will configure Settings for TestUser1) and add to proper groups
+	5. Review how to Delete TestUser Profiles for testing (The Default Profiles, Run Once Can only be tested on first log on of user)
+
 Tasks:
 
 	1. Make the corporate logo the default background for all users
