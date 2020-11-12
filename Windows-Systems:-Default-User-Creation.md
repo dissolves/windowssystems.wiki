@@ -19,7 +19,7 @@ Sources: Places of interest to explore more and get a better understanding
 
 Prelim:
 
-    # ### ## ### 1. Show Hidden File Setting
+    1. Show Hidden File Setting
 	2. Make sure your profile is in the Administrators Group
 	3. Delete All Profiles except Your Admin User ( NOTE: KEEP THE Administrator, Guest, DefaultAccount and WDAGUtilityAccount)
 	4. Create TestUser1 (Will be used as default user to test) and TestAdmin1 (Will configure Settings for TestUser1) and add to proper groups
@@ -65,7 +65,8 @@ How to customize the Taskbar: https://www.smartdeploy.com/blog/customize-default
 We need to see the C:\Users\Default & C:\Users\Public Folder to add Items via the GUI.\
 I like to unhide and see as much as I can so my setting are usually:
 
-![image](https://user-images.githubusercontent.com/74334265/98886331-76dfcd80-2459-11eb-9781-336583e9de6e.png)
+![image](https://user-images.githubusercontent.com/74334265/98891940-dbecf080-2464-11eb-8e52-b7ea5d888dd6.png)
+
 
 Show Hidden files Completion Path:
 File Explorer > View > Options > Folder Options > View
