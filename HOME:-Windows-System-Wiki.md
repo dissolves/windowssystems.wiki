@@ -13,4 +13,4 @@ Windows System Wiki Will Include Task to Procedure Tables, Permission Tables etc
 
 ### Chapters
 
-[Default Profile Configuration]
+[Default Profile Configuration](https://github.com/dissolves/windowssystems/wiki/Default-User-Profile-Configuration)
