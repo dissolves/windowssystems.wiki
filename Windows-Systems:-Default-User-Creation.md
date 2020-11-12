@@ -30,14 +30,15 @@ How to customize the Taskbar: https://www.smartdeploy.com/blog/customize-default
 
 **Show Hidden Files**
 
+We need to see the C:\Users\Default & C:\Users\Public Folder to add Items via the GUI.\
+I like to unhide and see as much as I can so my setting are usually:
 
+![image](https://user-images.githubusercontent.com/74334265/98886331-76dfcd80-2459-11eb-9781-336583e9de6e.png)
 
 Path \
 File Explorer > View > Options > Folder Options > View
 
 -	Show hidden files folders and drives
--	Do not hide anything
--	Display everything
 
 [image](https://user-images.githubusercontent.com/74334265/98886331-76dfcd80-2459-11eb-9781-336583e9de6e.png
 
