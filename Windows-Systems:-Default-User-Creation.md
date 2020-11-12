@@ -26,7 +26,7 @@ Load Default User Registry Settings: https://chadschultz.azurewebsites.net/2012/
 RunOnce registry key: https://cmatskas.com/configure-a-runonce-task-on-windows/ \
 Configure the Start Menu: https://www.smartdeploy.com/blog/customize-default-profiles/ \
 Taskbar sample configuration: https://docs.microsoft.com/en-us/windows/configuration/configure-windows-10-taskbar#remove-default-apps-and-add-your-own \
-How to customize the Taskbar: https://www.smartdeploy.com/blog/customize-default-profiles/ \
+How to customize the Taskbar: https://www.smartdeploy.com/blog/customize-default-profiles/ 
 
 **Show Hidden Files**
 
@@ -38,6 +38,8 @@ File Explorer > View > Options > Folder Options > View
 -	Show hidden files folders and drives
 -	Do not hide anything
 -	Display everything
+
+[image](https://user-images.githubusercontent.com/74334265/98886331-76dfcd80-2459-11eb-9781-336583e9de6e.png
 
 Creating User & Group Profiles: * Add your profile to the local admin group if possible
 
