@@ -1,6 +1,7 @@
-# Outline
+## Outline of Windows System Wiki 
+- By Dissolved
 
-Windows System wiki repo is a public repo for reference in Windows Systems. I am building it to remember the base and celebrate the more complex.
+Windows System wiki is  public for reference in Windows Systems. I am building it to remember the base and celebrate the more complex.
 
 This wiki requires documentation structure as such:
 
