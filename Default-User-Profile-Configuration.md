@@ -127,6 +127,14 @@ Set-Location -Path C:\Users\Public\Desktop
 Remove-Item "Google Chrome.lnk"
 
 }
+Set-Location -Path $home\Desktop
+
+If (Test-Path “Google Chrome.lnk”){
+
+Remove-Item “Goolge Chrome.lnk”
+
+}
+
 ```
 
 4. Save the file as "RemoveChrome.ps1" in the public documents folder
@@ -147,15 +155,75 @@ Remove-Item "Google Chrome.lnk"
 `Copy-Item "LayoutModification.xml" -Path C:\Users\Default\AppData\Local\Microsoft\Windows\Shell`
 
 
+### Procedure Task 6: Configure taskbar with important links for employees
+
+1. Use notepad from powershell to open LayoutModification.xml THIS IS IMPORTANT AS SAVING IT THIS WAY AS ADMIN SHELL WE CAN MAKE CHANGES 
+
+`notepad C:\Users\Default\AppData\Local\Microsoft\Windows\Shell`
+
+2. A Look at the XML file
+
+```xml
+# Schemas Start Menu (Startlayout), Taskbar (tasklayout) the line you do not have if you don't have it
+
+<?xml version="1.0" encoding="utf-8"?>
+<LayoutModificationTemplate
+    xmlns="http://schemas.microsoft.com/Start/2014/LayoutModification"
+    xmlns:defaultlayout="http://schemas.microsoft.com/Start/2014/FullDefaultLayout"
+    xmlns:start="http://schemas.microsoft.com/Start/2014/StartLayout"
+    xmlns:taskbar="http://schemas.microsoft.com/Start/2014/TaskbarLayout"
+    Version="1">
+
+ # Below is where the customizing begins (TASKBAR LAYOUT)  [Patter is taskbar:UWA  AppUserModelID = "location of application or .lnk" 
+
+ <CustomTaskbarLayoutCollection PinListPlacement="Replace">
+    <defaultlayout:TaskbarLayout region="US">
+      <taskbar:TaskbarPinList >
+
+        <taskbar:UWA AppUserModelID="Microsoft.MicrosoftEdge_8wekyb3d8bbwe!MicrosoftEdge" />
+        <taskbar:DesktopApp DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\System Tools\File Explorer.lnk" />
+        <taskbar:UWA AppUserModelID="Microsoft.Office.Word_8wekyb3d8bbwe!microsoft.word" />
+        <taskbar:DesktopApp DesktopApplicationLinkPath="%ALLUSERSPROFILE%\Microsoft\Windows\Start Menu\Programs\Accessories\Paint.lnk"/>
+        <taskbar:UWA AppUserModelID="Microsoft.Reader_8wekyb3d8bbwe!Microsoft.Reader" />
+
+      </taskbar:TaskbarPinList>
+    </defaultlayout:TaskbarLayout>
+</CustomTaskbarLayoutCollection>
+
+# Here we are starting the Start:tile options 
+
+
+<LayoutOptions StartTileGroupCellWidth="6" StartTileGroupsColumnCount="1" />
+  <DefaultLayoutOverride>
+    <StartLayoutCollection>
+      <defaultlayout:StartLayout GroupCellWidth="6" xmlns:defaultlayout="http://schemas.microsoft.com/Start/2014/FullDefaultLayout">
+
+
+        <start:Group Name="Life at a glance" xmlns:start="http://schemas.microsoft.com/Start/2014/StartLayout">
+          <start:Tile Size="2x2" Column="0" Row="0" AppUserModelID="Microsoft.MicrosoftEdge_8wekyb3d8bbwe!MicrosoftEdge" />
+          <start:Tile Size="2x2" Column="4" Row="0" AppUserModelID="Microsoft.Windows.Cortana_cw5n1h2txyewy!CortanaUI" />
+          <start:Tile Size="2x2" Column="2" Row="0" AppUserModelID="Microsoft.BingWeather_8wekyb3d8bbwe!App" />
+
+
+        </start:Group>        
+      </defaultlayout:StartLayout>
+    </StartLayoutCollection>
+  </DefaultLayoutOverride>
 
 
 
+</LayoutModificationTemplate>
+```
+3. What we are modifying
+
+* Adding Schema for Taskbar if needed in area listed above: xmlns:taskbar="http://schemas.microsoft.com/Start/2014/TaskbarLayout" in the schema area
+
+* Modifying what taskbar shows: <taskbar:DesktopApp DesktopApplicationLinkPath="%APPDATA%\Microsoft\Windows\Start Menu\Programs\System Tools\File Explorer.lnk" /> (this adds filexplorer)
 
 
+---
 
-
-
-
+## Resources
 
 [Wallpaper](https://www.smartdeploy.com/blog/customize-default-profiles/)
 
