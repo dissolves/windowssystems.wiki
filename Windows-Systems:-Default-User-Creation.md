@@ -80,7 +80,7 @@ File Explorer > View > Options > Folder Options > View
 You will want to be Administrator or Add your profile to the Administrator Group  
 
 
-Control Panel > Administrative Tools > Computer Management > Local Users and Groups > Right Click Users 
+Control Panel > Administrative Tools > Computer Management > Local Users and Groups > In Groups make sure your Current profile is admin
 
 Create New user or Group
 
@@ -92,8 +92,10 @@ Right click on Group and enter user to add
 
 Deleting User Profiles:
 
--	This deletes the profile created for the user not the user to delete user do that through computer management
--	
+![image](https://user-images.githubusercontent.com/74334265/98891902-c5469980-2464-11eb-9a73-10b34fc3decd.png)
+
+NOTE: This deletes the profile created for the user not the user to delete user do that through computer management
+
 Right-click Computer->Properties->Advanced System Settings->Advance Tab->User Profiles->Settings Button OR Control Panel > System > Advanced System Settings > Advance tab > User Profiles > Settings Button
 Select the profile you want to delete (if you’ve already deleted the user, the profile will show up as “Unknown Account”) and click the delete button.
 If you can’t delete a user, check to make sure you are not logged in as that user.
