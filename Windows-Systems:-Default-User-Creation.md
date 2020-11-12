@@ -2,21 +2,42 @@
 
 Overview:
 
-This documentation explains how to create DEFAULT USER profiles in Window 10 Systems \
-The creation of Default User Profiles allows the Administrator to set a base profile for all new users via Windows 10 GUI and some Powershell\
+This documentation explains how to create DEFAULT USER profiles in Window 10 Systems\ 
+The creation of Default User Profiles allows the Administrator to set a base profile for all new users\
+Performing this will assist in Default Profile Creation on Home Windows 10 Systems as well as concepts for Enterprise\
+I am explaining the process on a Windows 10 VMWare image and will assume you have an image ready although this is not needed\
+
+I go through these main steps in my documentation:
+
+Prelims: This step is not needed but I added it for practice. If you are browsing for more specific answers please skip. This prelim assumes you have a test Windows 10 image in a virtual machine 
+
+Tasks: Configure for the default user profile a Wallpaper, Desktop Icons, Removal of Icons desktop and taskbar (Edge and chrome) is the example here, configure the start menu and Configure the taskbar
+
+Procedure: Group Policy for the Desktop background, Utilizing default and Public Profile (why we show hidden files), Modifying Registry settings (Edge Removal), Removal of Chrome on the Desktop (Script, Loading / Unloading DAT hive), Start Menu and Taskbar Settings in the XML file
+
+Sources: Places of interest to explore more and get a better understanding
 
 Tasks:
-- Showing hidden files 
-- Creating User and Group 
-- Deletion of User Profiles (In case an error is made)
-- Setting Deafult Wallpaper
-- Setting Desktop ICONs
-- Removing Microsoft Edge (From Desktop)
-- Configure the Start Menu
-- Configure the Taskbar
-- Remove the Chrome Icon from the Desktop (Chrome automatically checks for shortcut)
-- Loading NTUSER.DAT hive, making changes and Unloading the hive 
 
+	1. Make the corporate logo the default background for all users
+	2. Set the Desktop icons
+	3. Remove the Microsoft Edge icon
+	4. Remove the Chrome desktop shortcut
+	5. Configure the Start Menu with important links for employees
+    6.Configure the taskbar with important links for employees
+
+
+
+Procedure:
+
+	1. Group policy will be used to set the desktop background
+	2. Desktop shortcuts will be configured by adding or deleting them from either 
+        the default or public profile
+	3. The Edge desktop shortcut will be removed by modifying a registry setting
+	4. The Chrome desktop icon will be removed by writing a PowerShell script 
+        that will run when the user first logs in
+	5. The start menu will be configured by using a PowerShell command that creates a an XML configuration file
+        The taskbar will be configured by modifying the XML configuration file
 
 Sources:
 
@@ -28,21 +49,27 @@ Configure the Start Menu: https://www.smartdeploy.com/blog/customize-default-pro
 Taskbar sample configuration: https://docs.microsoft.com/en-us/windows/configuration/configure-windows-10-taskbar#remove-default-apps-and-add-your-own \
 How to customize the Taskbar: https://www.smartdeploy.com/blog/customize-default-profiles/ 
 
-**Show Hidden Files**
+
+** Prelims (Assume you already have a VM with Windows 10 installed and with a backup snap shot**
+
+**1. Show Hidden Files**
 
 We need to see the C:\Users\Default & C:\Users\Public Folder to add Items via the GUI.\
 I like to unhide and see as much as I can so my setting are usually:
 
 ![image](https://user-images.githubusercontent.com/74334265/98886331-76dfcd80-2459-11eb-9781-336583e9de6e.png)
 
-Path \
+Show Hidden files Completion Path:
 File Explorer > View > Options > Folder Options > View
 
 -	Show hidden files folders and drives
 
-[image](https://user-images.githubusercontent.com/74334265/98886331-76dfcd80-2459-11eb-9781-336583e9de6e.png
 
-Creating User & Group Profiles: * Add your profile to the local admin group if possible
+
+**Creating User & Group Profiles** 
+
+You will want to be Administrator or Add your profile to the Administrator Group  
+
 
 Control Panel > Administrative Tools > Computer Management > Local Users and Groups > Right Click Users 
 
